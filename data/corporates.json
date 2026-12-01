@@ -1,345 +1,345 @@
 {
-  "updated": "2026-11-28T04:08:58+00:00",
+  "updated": "2026-12-01T11:07:01+00:00",
   "demo": false,
   "source": "FINRA",
   "notice": "Data owned and provided by FINRA. Shown free of charge for non-commercial use; not to be redistributed.",
   "breadth": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "rows": [
       {
-        "declines": 6897,
-        "totalVolume": 10671.291796,
-        "advances": 2690,
-        "unchanged": 56,
-        "totalTrades": 10028,
-        "tradeReportDate": "2026-11-27",
-        "fiftyTwoWeekHigh": 71,
+        "declines": 8988,
+        "totalVolume": 79889.985158,
+        "advances": 3968,
+        "unchanged": 71,
+        "totalTrades": 14228,
+        "tradeReportDate": "2026-11-30",
+        "fiftyTwoWeekHigh": 208,
         "productCategory": "all securities",
-        "fiftyTwoWeekLow": 229
+        "fiftyTwoWeekLow": 671
       },
       {
-        "declines": 6312,
-        "totalVolume": 9094.764015,
-        "advances": 1996,
-        "unchanged": 47,
-        "totalTrades": 8537,
-        "tradeReportDate": "2026-11-27",
-        "fiftyTwoWeekHigh": 45,
+        "declines": 8194,
+        "totalVolume": 70542.550256,
+        "advances": 2998,
+        "unchanged": 44,
+        "totalTrades": 11754,
+        "tradeReportDate": "2026-11-30",
+        "fiftyTwoWeekHigh": 81,
         "productCategory": "investment grade",
-        "fiftyTwoWeekLow": 109
+        "fiftyTwoWeekLow": 384
       },
       {
-        "declines": 543,
-        "totalVolume": 1238.03378,
-        "advances": 621,
-        "unchanged": 7,
-        "totalTrades": 1373,
-        "tradeReportDate": "2026-11-27",
-        "fiftyTwoWeekHigh": 26,
+        "declines": 716,
+        "totalVolume": 7170.463901,
+        "advances": 834,
+        "unchanged": 21,
+        "totalTrades": 2243,
+        "tradeReportDate": "2026-11-30",
+        "fiftyTwoWeekHigh": 123,
         "productCategory": "high yield",
-        "fiftyTwoWeekLow": 120
+        "fiftyTwoWeekLow": 281
       },
       {
-        "declines": 42,
-        "totalVolume": 338.494,
-        "advances": 73,
-        "unchanged": 2,
-        "totalTrades": 118,
-        "tradeReportDate": "2026-11-27",
-        "fiftyTwoWeekHigh": 0,
+        "declines": 78,
+        "totalVolume": 2176.971,
+        "advances": 136,
+        "unchanged": 6,
+        "totalTrades": 231,
+        "tradeReportDate": "2026-11-30",
+        "fiftyTwoWeekHigh": 4,
         "productCategory": "convertibles",
-        "fiftyTwoWeekLow": 0
+        "fiftyTwoWeekLow": 6
       }
     ]
   },
   "sentiment": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "rows": [
       {
-        "totalVolume": 10679.475586,
-        "totalTransactions": 71220,
-        "totalTrades": 10070,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 79936.581817,
+        "totalTransactions": 175657,
+        "totalTrades": 14305,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "all securities",
         "productCategory": "all securities"
       },
       {
-        "totalVolume": 2939.301434,
-        "totalTransactions": 18702,
-        "totalTrades": 7104,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 34208.72412,
+        "totalTransactions": 53470,
+        "totalTrades": 11774,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "all securities",
         "productCategory": "customer buy"
       },
       {
-        "totalVolume": 2856.170317,
-        "totalTransactions": 25158,
-        "totalTrades": 5659,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 25322.179309,
+        "totalTransactions": 58998,
+        "totalTrades": 10042,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "all securities",
         "productCategory": "customer sell"
       },
       {
-        "totalVolume": 726.337745,
-        "totalTransactions": 1974,
-        "totalTrades": 1626,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 4075.988789,
+        "totalTransactions": 5162,
+        "totalTrades": 3761,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "all securities",
         "productCategory": "affiliate buy"
       },
       {
-        "totalVolume": 1013.784812,
-        "totalTransactions": 2908,
-        "totalTrades": 2238,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 2674.134087,
+        "totalTransactions": 4431,
+        "totalTrades": 3206,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "all securities",
         "productCategory": "affiliate sell"
       },
       {
-        "totalVolume": 3143.881277,
-        "totalTransactions": 22478,
-        "totalTrades": 6761,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 13655.55551,
+        "totalTransactions": 53596,
+        "totalTrades": 10446,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "all securities",
         "productCategory": "inter-dealer"
       },
       {
-        "totalVolume": 9094.764015,
-        "totalTransactions": 64422,
-        "totalTrades": 8537,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 70542.550256,
+        "totalTransactions": 156352,
+        "totalTrades": 11755,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "investment grade",
         "productCategory": "all securities"
       },
       {
-        "totalVolume": 2523.272072,
-        "totalTransactions": 16752,
-        "totalTrades": 6143,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 30330.904404,
+        "totalTransactions": 46789,
+        "totalTrades": 9826,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "investment grade",
         "productCategory": "customer buy"
       },
       {
-        "totalVolume": 2382.757704,
-        "totalTransactions": 23805,
-        "totalTrades": 5009,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 22081.470445,
+        "totalTransactions": 54165,
+        "totalTrades": 8692,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "investment grade",
         "productCategory": "customer sell"
       },
       {
-        "totalVolume": 605.334692,
-        "totalTransactions": 1690,
-        "totalTrades": 1385,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 3661.099868,
+        "totalTransactions": 4687,
+        "totalTrades": 3401,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "investment grade",
         "productCategory": "affiliate buy"
       },
       {
-        "totalVolume": 852.5094,
-        "totalTransactions": 2466,
-        "totalTrades": 1851,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 2330.52951,
+        "totalTransactions": 3805,
+        "totalTrades": 2715,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "investment grade",
         "productCategory": "affiliate sell"
       },
       {
-        "totalVolume": 2730.890145,
-        "totalTransactions": 19709,
-        "totalTrades": 5777,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 12138.546027,
+        "totalTransactions": 46906,
+        "totalTrades": 8732,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "investment grade",
         "productCategory": "inter-dealer"
       },
       {
-        "totalVolume": 1238.03378,
-        "totalTransactions": 6379,
-        "totalTrades": 1373,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 7170.463901,
+        "totalTransactions": 17789,
+        "totalTrades": 2243,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "high yield",
         "productCategory": "all securities"
       },
       {
-        "totalVolume": 273.369302,
-        "totalTransactions": 1820,
-        "totalTrades": 877,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 2711.256246,
+        "totalTransactions": 5989,
+        "totalTrades": 1687,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "high yield",
         "productCategory": "customer buy"
       },
       {
-        "totalVolume": 306.673049,
-        "totalTransactions": 1221,
-        "totalTrades": 561,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 2268.328024,
+        "totalTransactions": 4413,
+        "totalTrades": 1162,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "high yield",
         "productCategory": "customer sell"
       },
       {
-        "totalVolume": 108.693052,
-        "totalTransactions": 279,
-        "totalTrades": 236,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 394.16692,
+        "totalTransactions": 462,
+        "totalTrades": 349,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "high yield",
         "productCategory": "affiliate buy"
       },
       {
-        "totalVolume": 142.955293,
-        "totalTransactions": 406,
-        "totalTrades": 351,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 322.331571,
+        "totalTransactions": 602,
+        "totalTrades": 469,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "high yield",
         "productCategory": "affiliate sell"
       },
       {
-        "totalVolume": 406.343083,
-        "totalTransactions": 2653,
-        "totalTrades": 916,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 1474.381139,
+        "totalTransactions": 6323,
+        "totalTrades": 1567,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "high yield",
         "productCategory": "inter-dealer"
       },
       {
-        "totalVolume": 338.494,
-        "totalTransactions": 336,
-        "totalTrades": 118,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 2176.971,
+        "totalTransactions": 1348,
+        "totalTrades": 231,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "convertible bonds",
         "productCategory": "all securities"
       },
       {
-        "totalVolume": 138.411,
-        "totalTransactions": 99,
-        "totalTrades": 55,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 1149.579,
+        "totalTransactions": 620,
+        "totalTrades": 197,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "convertible bonds",
         "productCategory": "customer buy"
       },
       {
-        "totalVolume": 166.713,
-        "totalTransactions": 131,
-        "totalTrades": 88,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 972.231,
+        "totalTransactions": 411,
+        "totalTrades": 179,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "convertible bonds",
         "productCategory": "customer sell"
       },
       {
-        "totalVolume": 12.31,
-        "totalTransactions": 5,
-        "totalTrades": 5,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 20.722,
+        "totalTransactions": 13,
+        "totalTrades": 11,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "convertible bonds",
         "productCategory": "affiliate buy"
       },
       {
-        "totalVolume": 17.475,
-        "totalTransactions": 24,
-        "totalTrades": 24,
-        "tradeReportDate": "2026-11-27",
+        "totalVolume": 7.597,
+        "totalTransactions": 14,
+        "totalTrades": 13,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "convertible bonds",
         "productCategory": "affiliate sell"
       },
       {
-        "totalVolume": 3.585,
+        "totalVolume": 26.842,
+        "totalTransactions": 290,
+        "totalTrades": 80,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "convertible bonds",
+        "productCategory": "inter-dealer"
+      },
+      {
+        "totalVolume": 0.113,
+        "totalTransactions": 8,
+        "totalTrades": 8,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "church bonds",
+        "productCategory": "all securities"
+      },
+      {
+        "totalVolume": 0,
+        "totalTransactions": 0,
+        "totalTrades": 0,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "church bonds",
+        "productCategory": "customer buy"
+      },
+      {
+        "totalVolume": 0.113,
+        "totalTransactions": 8,
+        "totalTrades": 8,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "church bonds",
+        "productCategory": "customer sell"
+      },
+      {
+        "totalVolume": 0,
+        "totalTransactions": 0,
+        "totalTrades": 0,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "church bonds",
+        "productCategory": "affiliate buy"
+      },
+      {
+        "totalVolume": 0,
+        "totalTransactions": 0,
+        "totalTrades": 0,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "church bonds",
+        "productCategory": "affiliate sell"
+      },
+      {
+        "totalVolume": 0,
+        "totalTransactions": 0,
+        "totalTrades": 0,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "church bonds",
+        "productCategory": "inter-dealer"
+      },
+      {
+        "totalVolume": 46.483659,
+        "totalTransactions": 160,
+        "totalTrades": 68,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "equity linked notes",
+        "productCategory": "all securities"
+      },
+      {
+        "totalVolume": 16.984469,
+        "totalTransactions": 72,
+        "totalTrades": 64,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "equity linked notes",
+        "productCategory": "customer buy"
+      },
+      {
+        "totalVolume": 0.03684,
+        "totalTransactions": 1,
+        "totalTrades": 1,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "equity linked notes",
+        "productCategory": "customer sell"
+      },
+      {
+        "totalVolume": 0,
+        "totalTransactions": 0,
+        "totalTrades": 0,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "equity linked notes",
+        "productCategory": "affiliate buy"
+      },
+      {
+        "totalVolume": 13.676005,
+        "totalTransactions": 10,
+        "totalTrades": 9,
+        "tradeReportDate": "2026-11-30",
+        "tradeType": "equity linked notes",
+        "productCategory": "affiliate sell"
+      },
+      {
+        "totalVolume": 15.786344,
         "totalTransactions": 77,
-        "totalTrades": 34,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "convertible bonds",
-        "productCategory": "inter-dealer"
-      },
-      {
-        "totalVolume": 0.001,
-        "totalTransactions": 1,
-        "totalTrades": 1,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "church bonds",
-        "productCategory": "all securities"
-      },
-      {
-        "totalVolume": 0,
-        "totalTransactions": 0,
-        "totalTrades": 0,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "church bonds",
-        "productCategory": "customer buy"
-      },
-      {
-        "totalVolume": 0,
-        "totalTransactions": 0,
-        "totalTrades": 0,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "church bonds",
-        "productCategory": "customer sell"
-      },
-      {
-        "totalVolume": 0,
-        "totalTransactions": 0,
-        "totalTrades": 0,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "church bonds",
-        "productCategory": "affiliate buy"
-      },
-      {
-        "totalVolume": 0,
-        "totalTransactions": 0,
-        "totalTrades": 0,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "church bonds",
-        "productCategory": "affiliate sell"
-      },
-      {
-        "totalVolume": 0.001,
-        "totalTransactions": 1,
-        "totalTrades": 1,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "church bonds",
-        "productCategory": "inter-dealer"
-      },
-      {
-        "totalVolume": 8.18279,
-        "totalTransactions": 82,
-        "totalTrades": 41,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "equity linked notes",
-        "productCategory": "all securities"
-      },
-      {
-        "totalVolume": 4.249059,
-        "totalTransactions": 31,
-        "totalTrades": 29,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "equity linked notes",
-        "productCategory": "customer buy"
-      },
-      {
-        "totalVolume": 0.026564,
-        "totalTransactions": 1,
-        "totalTrades": 1,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "equity linked notes",
-        "productCategory": "customer sell"
-      },
-      {
-        "totalVolume": 0,
-        "totalTransactions": 0,
-        "totalTrades": 0,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "equity linked notes",
-        "productCategory": "affiliate buy"
-      },
-      {
-        "totalVolume": 0.845118,
-        "totalTransactions": 12,
-        "totalTrades": 12,
-        "tradeReportDate": "2026-11-27",
-        "tradeType": "equity linked notes",
-        "productCategory": "affiliate sell"
-      },
-      {
-        "totalVolume": 3.062048,
-        "totalTransactions": 38,
-        "totalTrades": 33,
-        "tradeReportDate": "2026-11-27",
+        "totalTrades": 67,
+        "tradeReportDate": "2026-11-30",
         "tradeType": "equity linked notes",
         "productCategory": "inter-dealer"
       }
