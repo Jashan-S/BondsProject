@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10T10:41:54+00:00",
+  "updated": "2026-12-11T11:43:32+00:00",
   "asof": {
-    "us": "2026-12-08",
-    "canada": "2026-12-08"
+    "us": "2026-12-09",
+    "canada": "2026-12-09"
   },
   "history_from": {
     "us": "2024-01-02",
@@ -11,203 +11,203 @@
   "us": {
     "moves": {
       "2Y": {
-        "level": 4.83,
-        "date": "2026-12-08",
-        "1d": 4,
-        "1w": 9,
-        "1m": 32,
-        "3m": 44,
-        "1y": 126
+        "level": 4.78,
+        "date": "2026-12-09",
+        "1d": -5,
+        "1w": -8,
+        "1m": 22,
+        "3m": 35,
+        "1y": 117
       },
       "5Y": {
-        "level": 4.85,
-        "date": "2026-12-08",
-        "1d": 1,
-        "1w": 9,
-        "1m": 21,
-        "3m": 28,
-        "1y": 110
+        "level": 4.78,
+        "date": "2026-12-09",
+        "1d": -7,
+        "1w": -13,
+        "1m": 11,
+        "3m": 17,
+        "1y": 100
       },
       "10Y": {
-        "level": 5.01,
-        "date": "2026-12-08",
-        "1d": 0,
-        "1w": 8,
-        "1m": 15,
-        "3m": 21,
-        "1y": 84
+        "level": 4.92,
+        "date": "2026-12-09",
+        "1d": -9,
+        "1w": -15,
+        "1m": 4,
+        "3m": 9,
+        "1y": 74
       },
       "30Y": {
-        "level": 5.38,
-        "date": "2026-12-08",
-        "1d": 1,
-        "1w": 7,
-        "1m": 12,
-        "3m": 13,
-        "1y": 57
+        "level": 5.31,
+        "date": "2026-12-09",
+        "1d": -7,
+        "1w": -11,
+        "1m": 5,
+        "3m": 3,
+        "1y": 51
       }
     },
     "slopes": {
       "2s10s": {
-        "level": 18,
-        "date": "2026-12-08",
+        "level": 14,
+        "date": "2026-12-09",
         "1d": -4,
-        "1w": -1,
-        "1m": -17,
-        "3m": -23,
-        "1y": -42
+        "1w": -7,
+        "1m": -18,
+        "3m": -26,
+        "1y": -43
       },
       "5s30s": {
         "level": 53,
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "1d": 0,
-        "1w": -2,
-        "1m": -9,
-        "3m": -15,
-        "1y": -53
+        "1w": 2,
+        "1m": -6,
+        "3m": -14,
+        "1y": -49
       },
       "3m10y": {
-        "level": 64,
-        "date": "2026-12-08",
-        "1d": 0,
-        "1w": 3,
-        "1m": -3,
-        "3m": -22,
-        "1y": 20
+        "level": 54,
+        "date": "2026-12-09",
+        "1d": -10,
+        "1w": -20,
+        "1m": -10,
+        "3m": -34,
+        "1y": 9
       }
     },
     "range_1y": {
       "2Y": {
         "window_days": 365,
-        "from": "2025-12-08",
+        "from": "2025-12-09",
         "n": 250,
         "low": 3.38,
         "low_date": "2026-02-27",
         "high": 4.92,
         "high_date": "2026-09-28",
-        "percentile": 95
+        "percentile": 90
       },
       "10Y": {
         "window_days": 365,
-        "from": "2025-12-08",
+        "from": "2025-12-09",
         "n": 250,
         "low": 3.97,
         "low_date": "2026-02-27",
         "high": 5.31,
         "high_date": "2026-10-05",
-        "percentile": 87
+        "percentile": 79
       }
     }
   },
   "canada": {
     "moves": {
       "2Y": {
-        "level": 3.35,
-        "date": "2026-12-08",
-        "1d": -1,
-        "1w": -4,
-        "1m": 23,
-        "3m": 22,
-        "1y": 71
+        "level": 3.23,
+        "date": "2026-12-09",
+        "1d": -12,
+        "1w": -21,
+        "1m": 10,
+        "3m": 7,
+        "1y": 54
       },
       "5Y": {
-        "level": 3.48,
-        "date": "2026-12-08",
-        "1d": -3,
-        "1w": -8,
-        "1m": 12,
-        "3m": 4,
-        "1y": 47
-      },
-      "10Y": {
-        "level": 3.71,
-        "date": "2026-12-08",
-        "1d": -4,
-        "1w": -8,
-        "1m": 6,
-        "3m": -10,
+        "level": 3.36,
+        "date": "2026-12-09",
+        "1d": -12,
+        "1w": -25,
+        "1m": 1,
+        "3m": -12,
         "1y": 29
       },
+      "10Y": {
+        "level": 3.62,
+        "date": "2026-12-09",
+        "1d": -9,
+        "1w": -22,
+        "1m": -1,
+        "3m": -22,
+        "1y": 16
+      },
       "30Y": {
-        "level": 4.1,
-        "date": "2026-12-08",
-        "1d": -3,
-        "1w": -4,
-        "1m": 11,
-        "3m": -9,
-        "1y": 26
+        "level": 4.04,
+        "date": "2026-12-09",
+        "1d": -6,
+        "1w": -14,
+        "1m": 6,
+        "3m": -17,
+        "1y": 17
       }
     },
     "slopes": {
       "2s10s": {
-        "level": 36,
-        "date": "2026-12-08",
-        "1d": -3,
-        "1w": -4,
-        "1m": -17,
-        "3m": -32,
-        "1y": -42
+        "level": 39,
+        "date": "2026-12-09",
+        "1d": 3,
+        "1w": -1,
+        "1m": -11,
+        "3m": -29,
+        "1y": -38
       },
       "5s30s": {
-        "level": 62,
-        "date": "2026-12-08",
-        "1d": 0,
-        "1w": 4,
-        "1m": -1,
-        "3m": -13,
-        "1y": -21
+        "level": 68,
+        "date": "2026-12-09",
+        "1d": 6,
+        "1w": 11,
+        "1m": 5,
+        "3m": -5,
+        "1y": -12
       },
       "3m10y": {
-        "level": 90,
-        "date": "2026-12-08",
-        "1d": -4,
-        "1w": -11,
+        "level": 83,
+        "date": "2026-12-09",
+        "1d": -7,
+        "1w": -23,
         "1m": null,
         "3m": null,
-        "1y": -33
+        "1y": -44
       }
     },
     "range_1y": {
       "2Y": {
         "window_days": 365,
-        "from": "2025-12-08",
+        "from": "2025-12-09",
         "n": 249,
         "low": 2.39,
         "low_date": "2026-02-27",
         "high": 3.45,
         "high_date": "2026-12-03",
-        "percentile": 92
+        "percentile": 81
       },
       "10Y": {
         "window_days": 365,
-        "from": "2025-12-08",
+        "from": "2025-12-09",
         "n": 249,
         "low": 3.13,
         "low_date": "2026-02-27",
         "high": 3.99,
         "high_date": "2026-09-29",
-        "percentile": 75
+        "percentile": 65
       }
     }
   },
   "cross_border": {
     "2Y": {
-      "level": 148,
-      "date": "2026-12-08",
-      "1d": 5,
-      "1w": 6,
-      "1m": 9,
-      "3m": 22,
-      "1y": 55
+      "level": 155,
+      "date": "2026-12-09",
+      "1d": 7,
+      "1w": 13,
+      "1m": 12,
+      "3m": 28,
+      "1y": 63
     },
     "10Y": {
       "level": 130,
-      "date": "2026-12-08",
-      "1d": 4,
-      "1w": 5,
-      "1m": 9,
+      "date": "2026-12-09",
+      "1d": 0,
+      "1w": 7,
+      "1m": 5,
       "3m": 31,
-      "1y": 55
+      "1y": 58
     }
   },
   "policy": {
@@ -216,9 +216,9 @@
       4.0
     ],
     "fed_mid": 3.875,
-    "us_2y_minus_policy_bp": 96,
+    "us_2y_minus_policy_bp": 91,
     "boc_target": 2.5,
-    "canada_2y_minus_policy_bp": 85,
+    "canada_2y_minus_policy_bp": 73,
     "fed_upper_last_change": {
       "date": "2026-09-17",
       "from": 3.75,
@@ -232,75 +232,75 @@
   },
   "decomposition": {
     "1w": {
-      "from": "2026-11-30",
-      "to": "2026-12-08",
-      "nominal": 8,
-      "real": 10,
-      "breakeven": -4
+      "from": "2026-12-02",
+      "to": "2026-12-09",
+      "nominal": -15,
+      "real": -10,
+      "breakeven": 0
     },
     "1m": {
-      "from": "2026-11-06",
-      "to": "2026-12-08",
-      "nominal": 15,
-      "real": 25,
-      "breakeven": -12
+      "from": "2026-11-09",
+      "to": "2026-12-09",
+      "nominal": 4,
+      "real": 15,
+      "breakeven": -9
     },
     "3m": {
-      "from": "2026-09-08",
-      "to": "2026-12-08",
-      "nominal": 21,
-      "real": 45,
-      "breakeven": -26
+      "from": "2026-09-09",
+      "to": "2026-12-09",
+      "nominal": 9,
+      "real": 35,
+      "breakeven": -24
     }
   },
   "levels": {
-    "us_real_10y": 2.88,
-    "us_breakeven_10y": 2.11
+    "us_real_10y": 2.81,
+    "us_breakeven_10y": 2.13
   },
   "calendar": [
     {
       "bank": "Fed",
       "date": "2027-01-27",
-      "days_away": 48,
+      "days_away": 47,
       "date_label": "Wed 27 Jan 2027"
     },
     {
       "bank": "Bank of Canada",
       "date": "2027-01-27",
-      "days_away": 48,
+      "days_away": 47,
       "date_label": "Wed 27 Jan 2027"
     },
     {
       "bank": "Bank of Canada",
       "date": "2027-03-03",
-      "days_away": 83,
+      "days_away": 82,
       "date_label": "Wed 03 Mar 2027"
     },
     {
       "bank": "Fed",
       "date": "2027-03-17",
-      "days_away": 97,
+      "days_away": 96,
       "date_label": "Wed 17 Mar 2027"
     },
     {
       "bank": "Fed",
       "date": "2027-04-28",
-      "days_away": 139,
+      "days_away": 138,
       "date_label": "Wed 28 Apr 2027"
     },
     {
       "bank": "Bank of Canada",
       "date": "2027-04-28",
-      "days_away": 139,
+      "days_away": 138,
       "date_label": "Wed 28 Apr 2027"
     }
   ],
   "observations": [
-    "The US curve is positively sloped: the 10-year yields 18bp more than the 2-year, flatter by 17bp than a month ago.",
-    "The US 2-year yield is 96bp above the Fed funds target midpoint. A 2-year yield above the policy rate is consistent with markets expecting rates to average higher over the next two years.",
-    "The Canadian 2-year yield is 85bp above the Bank of Canada's target rate. A 2-year yield above the policy rate is consistent with markets expecting rates to average higher over the next two years.",
-    "Over the past month the US 10-year moved +15bp: real yield +25bp, inflation breakeven -12bp. Most of the move came from real yields.",
-    "US 10-year bonds yield 130bp more than Canadian 10-year bonds, a gap that widened by 9bp over the month.",
-    "The US 10-year is near the top of its one-year range (3.97% to 5.31%)."
+    "The US 10-year yield fell 15bp over the past week, to 4.92%.",
+    "The Canadian 10-year yield fell 22bp over the past week, to 3.62%.",
+    "The US curve is positively sloped: the 10-year yields 14bp more than the 2-year, flatter by 18bp than a month ago.",
+    "The US 2-year yield is 91bp above the Fed funds target midpoint. A 2-year yield above the policy rate is consistent with markets expecting rates to average higher over the next two years.",
+    "The Canadian 2-year yield is 73bp above the Bank of Canada's target rate. A 2-year yield above the policy rate is consistent with markets expecting rates to average higher over the next two years.",
+    "US 10-year bonds yield 130bp more than Canadian 10-year bonds."
   ]
 }
