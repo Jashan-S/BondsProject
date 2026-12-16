@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-15T16:10:26+00:00",
+  "updated": "2026-12-16T09:56:27+00:00",
   "demo": false,
   "us": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "curve": [
       {
         "tenor": "3M",
         "years": 0.25,
-        "yield": 4.37
+        "yield": 4.39
       },
       {
         "tenor": "6M",
         "years": 0.5,
-        "yield": 4.55
+        "yield": 4.58
       },
       {
         "tenor": "1Y",
@@ -22,32 +22,32 @@
       {
         "tenor": "2Y",
         "years": 2,
-        "yield": 4.74
+        "yield": 4.72
       },
       {
         "tenor": "5Y",
         "years": 5,
-        "yield": 4.73
+        "yield": 4.7
       },
       {
         "tenor": "7Y",
         "years": 7,
-        "yield": 4.8
+        "yield": 4.76
       },
       {
         "tenor": "10Y",
         "years": 10,
-        "yield": 4.88
+        "yield": 4.86
       },
       {
         "tenor": "20Y",
         "years": 20,
-        "yield": 5.3
+        "yield": 5.28
       },
       {
         "tenor": "30Y",
         "years": 30,
-        "yield": 5.26
+        "yield": 5.24
       }
     ]
   },
@@ -114,15 +114,15 @@
       "date": "2026-12-15"
     },
     "us_real_10y": {
-      "value": 2.79,
-      "date": "2026-12-11"
-    },
-    "us_breakeven_10y": {
-      "value": 2.08,
+      "value": 2.78,
       "date": "2026-12-14"
     },
+    "us_breakeven_10y": {
+      "value": 2.07,
+      "date": "2026-12-15"
+    },
     "boc_target": {
-      "value": 2.5,
+      "value": 2.75,
       "date": "2026-12-14"
     }
   }
