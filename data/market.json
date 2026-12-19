@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-18T01:40:02+00:00",
+  "updated": "2026-12-19T01:33:11+00:00",
   "demo": false,
   "us": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "curve": [
       {
         "tenor": "3M",
         "years": 0.25,
-        "yield": 4.39
+        "yield": 4.4
       },
       {
         "tenor": "6M",
         "years": 0.5,
-        "yield": 4.58
+        "yield": 4.6
       },
       {
         "tenor": "1Y",
         "years": 1,
-        "yield": 4.69
+        "yield": 4.73
       },
       {
         "tenor": "2Y",
         "years": 2,
-        "yield": 4.71
+        "yield": 4.81
       },
       {
         "tenor": "5Y",
         "years": 5,
-        "yield": 4.73
+        "yield": 4.82
       },
       {
         "tenor": "7Y",
         "years": 7,
-        "yield": 4.8
+        "yield": 4.89
       },
       {
         "tenor": "10Y",
         "years": 10,
-        "yield": 4.9
+        "yield": 4.99
       },
       {
         "tenor": "20Y",
         "years": 20,
-        "yield": 5.33
+        "yield": 5.41
       },
       {
         "tenor": "30Y",
         "years": 30,
-        "yield": 5.3
+        "yield": 5.38
       }
     ]
   },
   "canada": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "curve": [
       {
         "tenor": "3M",
@@ -67,7 +67,7 @@
       {
         "tenor": "1Y",
         "years": 1,
-        "yield": 3.04
+        "yield": 3.07
       },
       {
         "tenor": "2Y",
@@ -102,28 +102,28 @@
     ]
   },
   "spreads": {
-    "us_2s10s_bp": 19
+    "us_2s10s_bp": 18
   },
   "macro": {
     "fed_upper": {
       "value": 4.25,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     "fed_lower": {
       "value": 4.0,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     "us_real_10y": {
-      "value": 2.81,
-      "date": "2026-12-16"
+      "value": 2.86,
+      "date": "2026-12-17"
     },
     "us_breakeven_10y": {
-      "value": 2.13,
-      "date": "2026-12-17"
+      "value": 2.14,
+      "date": "2026-12-18"
     },
     "boc_target": {
       "value": 2.75,
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     }
   }
 }
