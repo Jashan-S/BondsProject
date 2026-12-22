@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-19T01:33:11+00:00",
+  "updated": "2026-12-22T03:27:32+00:00",
   "demo": false,
   "us": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "curve": [
       {
         "tenor": "3M",
         "years": 0.25,
-        "yield": 4.4
+        "yield": 4.42
       },
       {
         "tenor": "6M",
         "years": 0.5,
-        "yield": 4.6
+        "yield": 4.61
       },
       {
         "tenor": "1Y",
         "years": 1,
-        "yield": 4.73
+        "yield": 4.74
       },
       {
         "tenor": "2Y",
@@ -32,12 +32,12 @@
       {
         "tenor": "7Y",
         "years": 7,
-        "yield": 4.89
+        "yield": 4.88
       },
       {
         "tenor": "10Y",
         "years": 10,
-        "yield": 4.99
+        "yield": 4.98
       },
       {
         "tenor": "20Y",
@@ -47,83 +47,83 @@
       {
         "tenor": "30Y",
         "years": 30,
-        "yield": 5.38
+        "yield": 5.37
       }
     ]
   },
   "canada": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "curve": [
       {
         "tenor": "3M",
         "years": 0.25,
-        "yield": 2.8
+        "yield": 2.79
       },
       {
         "tenor": "6M",
         "years": 0.5,
-        "yield": 2.9
+        "yield": 2.87
       },
       {
         "tenor": "1Y",
         "years": 1,
-        "yield": 3.07
+        "yield": 3.09
       },
       {
         "tenor": "2Y",
         "years": 2,
-        "yield": 3.13
+        "yield": 3.25
       },
       {
         "tenor": "3Y",
         "years": 3,
-        "yield": 3.21
+        "yield": 3.32
       },
       {
         "tenor": "5Y",
         "years": 5,
-        "yield": 3.27
+        "yield": 3.39
       },
       {
         "tenor": "7Y",
         "years": 7,
-        "yield": 3.38
+        "yield": 3.49
       },
       {
         "tenor": "10Y",
         "years": 10,
-        "yield": 3.58
+        "yield": 3.69
       },
       {
         "tenor": "30Y",
         "years": 30,
-        "yield": 4.02
+        "yield": 4.13
       }
     ]
   },
   "spreads": {
-    "us_2s10s_bp": 18
+    "us_2s10s_bp": 17
   },
   "macro": {
     "fed_upper": {
       "value": 4.25,
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     "fed_lower": {
       "value": 4.0,
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     "us_real_10y": {
-      "value": 2.86,
-      "date": "2026-12-17"
+      "value": 2.84,
+      "date": "2026-12-18"
     },
     "us_breakeven_10y": {
-      "value": 2.14,
-      "date": "2026-12-18"
+      "value": 2.15,
+      "date": "2026-12-21"
     },
     "boc_target": {
       "value": 2.75,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     }
   }
 }
