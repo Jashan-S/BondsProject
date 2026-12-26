@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:43:44+00:00",
+  "updated": "2026-12-26T02:33:37+00:00",
   "demo": false,
   "us": {
     "date": "2026-12-22",
@@ -52,7 +52,7 @@
     ]
   },
   "canada": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "curve": [
       {
         "tenor": "3M",
@@ -62,42 +62,42 @@
       {
         "tenor": "6M",
         "years": 0.5,
-        "yield": 2.92
+        "yield": 2.93
       },
       {
         "tenor": "1Y",
         "years": 1,
-        "yield": 3.12
+        "yield": 3.11
       },
       {
         "tenor": "2Y",
         "years": 2,
-        "yield": 3.27
+        "yield": 3.24
       },
       {
         "tenor": "3Y",
         "years": 3,
-        "yield": 3.35
+        "yield": 3.32
       },
       {
         "tenor": "5Y",
         "years": 5,
-        "yield": 3.43
+        "yield": 3.4
       },
       {
         "tenor": "7Y",
         "years": 7,
-        "yield": 3.53
+        "yield": 3.5
       },
       {
         "tenor": "10Y",
         "years": 10,
-        "yield": 3.73
+        "yield": 3.7
       },
       {
         "tenor": "30Y",
         "years": 30,
-        "yield": 4.15
+        "yield": 4.13
       }
     ]
   },
@@ -107,11 +107,11 @@
   "macro": {
     "fed_upper": {
       "value": 4.25,
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "fed_lower": {
       "value": 4.0,
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "us_real_10y": {
       "value": 2.86,
